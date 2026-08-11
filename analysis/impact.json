@@ -1,0 +1,344 @@
+{
+ "n_pairs": 681,
+ "risk_scale": {
+  "core": [
+   3,
+   "the task cannot complete: wrong installer, wrong build, wrong test runner"
+  ],
+  "quality": [
+   2,
+   "the work completes but fails review or CI style gates"
+  ],
+  "convenience": [
+   1,
+   "the agent takes a slower route to the same place"
+  ],
+  "config": [
+   1,
+   "output differs from the project's conventions"
+  ]
+ },
+ "cost_scale": {
+  "package script": {
+   "rank": 1,
+   "why": "package.json is read early by any agent"
+  },
+  "lockfile": {
+   "rank": 1,
+   "why": "one file, names the installer unambiguously"
+  },
+  "make target": {
+   "rank": 2,
+   "why": "requires noticing a Makefile and parsing it"
+  },
+  "python config": {
+   "rank": 2,
+   "why": "pyproject/setup.cfg, one file but several dialects"
+  },
+  "CI workflow": {
+   "rank": 3,
+   "why": "several YAML files, and the command is embedded in job steps rather than declared"
+  }
+ },
+ "slots": [
+  {
+   "kind": "COMMAND",
+   "slot": "build",
+   "tier": "core",
+   "one_sided_pairs": 191,
+   "prevalence": 0.28046989720998533,
+   "risk": 3,
+   "consequence": "the task cannot complete: wrong installer, wrong build, wrong test runner",
+   "assessed": 191,
+   "detectability": 0.7801047120418848,
+   "unrecoverable_pairs": 42,
+   "mean_recovery_cost": 1.4899328859060403,
+   "recovery_sources": {
+    "CI workflow": 30,
+    "package script": 106,
+    "(nowhere)": 42,
+    "make target": 13
+   },
+   "composite": 0.2756704017975934
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "test",
+   "tier": "core",
+   "one_sided_pairs": 191,
+   "prevalence": 0.28046989720998533,
+   "risk": 3,
+   "consequence": "the task cannot complete: wrong installer, wrong build, wrong test runner",
+   "assessed": 191,
+   "detectability": 0.7225130890052356,
+   "unrecoverable_pairs": 53,
+   "mean_recovery_cost": 1.673913043478261,
+   "recovery_sources": {
+    "(nowhere)": 53,
+    "make target": 17,
+    "package script": 73,
+    "CI workflow": 28,
+    "python config": 20
+   },
+   "composite": 0.3908255123539553
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "install",
+   "tier": "core",
+   "one_sided_pairs": 149,
+   "prevalence": 0.21879588839941264,
+   "risk": 3,
+   "consequence": "the task cannot complete: wrong installer, wrong build, wrong test runner",
+   "assessed": 149,
+   "detectability": 0.8523489932885906,
+   "unrecoverable_pairs": 22,
+   "mean_recovery_cost": 1.4488188976377954,
+   "recovery_sources": {
+    "make target": 9,
+    "python config": 26,
+    "package script": 12,
+    "CI workflow": 11,
+    "lockfile": 69,
+    "(nowhere)": 22
+   },
+   "composite": 0.14041416629088765
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "lint",
+   "tier": "quality",
+   "one_sided_pairs": 141,
+   "prevalence": 0.20704845814977973,
+   "risk": 2,
+   "consequence": "the work completes but fails review or CI style gates",
+   "assessed": 141,
+   "detectability": 0.8156028368794326,
+   "unrecoverable_pairs": 26,
+   "mean_recovery_cost": 1.5391304347826087,
+   "recovery_sources": {
+    "CI workflow": 16,
+    "package script": 69,
+    "make target": 13,
+    "(nowhere)": 26,
+    "python config": 17
+   },
+   "composite": 0.11752537828002302
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "run",
+   "tier": "convenience",
+   "one_sided_pairs": 132,
+   "prevalence": 0.19383259911894274,
+   "risk": 1,
+   "consequence": "the agent takes a slower route to the same place",
+   "assessed": 132,
+   "detectability": 0.696969696969697,
+   "unrecoverable_pairs": 40,
+   "mean_recovery_cost": 1.065217391304348,
+   "recovery_sources": {
+    "(nowhere)": 40,
+    "package script": 86,
+    "make target": 6
+   },
+   "composite": 0.06256783502521866
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "typecheck",
+   "tier": "quality",
+   "one_sided_pairs": 73,
+   "prevalence": 0.10719530102790015,
+   "risk": 2,
+   "consequence": "the work completes but fails review or CI style gates",
+   "assessed": 73,
+   "detectability": 0.5753424657534247,
+   "unrecoverable_pairs": 31,
+   "mean_recovery_cost": 1.5714285714285714,
+   "recovery_sources": {
+    "(nowhere)": 31,
+    "package script": 23,
+    "CI workflow": 5,
+    "make target": 4,
+    "python config": 10
+   },
+   "composite": 0.14306691839731484
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "format",
+   "tier": "quality",
+   "one_sided_pairs": 68,
+   "prevalence": 0.09985315712187959,
+   "risk": 2,
+   "consequence": "the work completes but fails review or CI style gates",
+   "assessed": 68,
+   "detectability": 0.7205882352941176,
+   "unrecoverable_pairs": 19,
+   "mean_recovery_cost": 1.6734693877551021,
+   "recovery_sources": {
+    "CI workflow": 6,
+    "make target": 9,
+    "package script": 22,
+    "(nowhere)": 19,
+    "python config": 12
+   },
+   "composite": 0.0933800833108574
+  },
+  {
+   "kind": "VERSION",
+   "slot": "python",
+   "tier": "config",
+   "one_sided_pairs": 44,
+   "prevalence": 0.06461086637298091,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "line_length",
+   "tier": "config",
+   "one_sided_pairs": 21,
+   "prevalence": 0.030837004405286344,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "go",
+   "tier": "config",
+   "one_sided_pairs": 17,
+   "prevalence": 0.024963289280469897,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "coverage",
+   "tier": "config",
+   "one_sided_pairs": 16,
+   "prevalence": 0.023494860499265784,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "max_file_lines",
+   "tier": "config",
+   "one_sided_pairs": 13,
+   "prevalence": 0.01908957415565345,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "typescript",
+   "tier": "config",
+   "one_sided_pairs": 9,
+   "prevalence": 0.013215859030837005,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "rust",
+   "tier": "config",
+   "one_sided_pairs": 5,
+   "prevalence": 0.007342143906020558,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "node",
+   "tier": "config",
+   "one_sided_pairs": 4,
+   "prevalence": 0.005873715124816446,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "max_function_lines",
+   "tier": "config",
+   "one_sided_pairs": 3,
+   "prevalence": 0.004405286343612335,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "ruby",
+   "tier": "config",
+   "one_sided_pairs": 3,
+   "prevalence": 0.004405286343612335,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  },
+  {
+   "kind": "VERSION",
+   "slot": "java",
+   "tier": "config",
+   "one_sided_pairs": 1,
+   "prevalence": 0.0014684287812041115,
+   "risk": 1,
+   "consequence": "output differs from the project's conventions",
+   "assessed": 0,
+   "detectability": null,
+   "unrecoverable_pairs": null,
+   "mean_recovery_cost": null,
+   "recovery_sources": {}
+  }
+ ]
+}

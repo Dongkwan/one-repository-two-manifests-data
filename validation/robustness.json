@@ -1,0 +1,481 @@
+{
+ "n_pairs": 934,
+ "n_analysable": 681,
+ "n_held": 253,
+ "bootstrap": 2000,
+ "outcomes": {
+  "one_sided": [
+   {
+    "axis": "duplicate handling",
+    "specification": "one pair per content group",
+    "role": "main",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.61861715746252,
+    "ci_high": 0.6899076352964757,
+    "note": ""
+   },
+   {
+    "axis": "duplicate handling",
+    "specification": "all copies (group-size weighted)",
+    "role": "sensitivity",
+    "k": null,
+    "n": 684,
+    "estimate": 0.6564327485380117,
+    "ci_low": 0.6211453744493393,
+    "ci_high": 0.6930983847283406,
+    "note": "interval bootstrapped over the 681 content groups, not the 684 copies"
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "repository pair",
+    "role": "main",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.61861715746252,
+    "ci_high": 0.6899076352964757,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "one pair per owner",
+    "role": "sensitivity",
+    "k": 440,
+    "n": 672,
+    "estimate": 0.6547619047619048,
+    "ci_low": 0.6182107688681127,
+    "ci_high": 0.6899831613310358,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "organisation-owned only",
+    "role": "sensitivity",
+    "k": 98,
+    "n": 150,
+    "estimate": 0.6533333333333333,
+    "ci_low": 0.5748226349360885,
+    "ci_high": 0.7259908678287008,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "user-owned only",
+    "role": "sensitivity",
+    "k": 348,
+    "n": 531,
+    "estimate": 0.655367231638418,
+    "ci_low": 0.6141872998223177,
+    "ci_high": 0.694858661192221,
+    "note": ""
+   },
+   {
+    "axis": "slot space",
+    "specification": "closed 18 slots",
+    "role": "main",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.61861715746252,
+    "ci_high": 0.6899076352964757,
+    "note": "n changes with the space: a pair answering nothing inside it is not analysable there"
+   },
+   {
+    "axis": "slot space",
+    "specification": "core 3 only (install/build/test)",
+    "role": "sensitivity",
+    "k": 354,
+    "n": 617,
+    "estimate": 0.5737439222042139,
+    "ci_low": 0.5344532593029001,
+    "ci_high": 0.6123445432844944,
+    "note": "n changes with the space: a pair answering nothing inside it is not analysable there"
+   },
+   {
+    "axis": "slot space",
+    "specification": "COMMAND 7 only (= excluding VERSION and NUMERIC)",
+    "role": "sensitivity",
+    "k": 421,
+    "n": 658,
+    "estimate": 0.6398176291793313,
+    "ci_low": 0.6025888387987908,
+    "ci_high": 0.6758194504650563,
+    "note": "n changes with the space: a pair answering nothing inside it is not analysable there"
+   },
+   {
+    "axis": "held judgment",
+    "specification": "pairs answering no closed slot excluded",
+    "role": "main",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.61861715746252,
+    "ci_high": 0.6899076352964757,
+    "note": ""
+   },
+   {
+    "axis": "held judgment",
+    "specification": "worst case (held pairs counted as gaps)",
+    "role": "sensitivity",
+    "k": 699,
+    "n": 934,
+    "estimate": 0.7483940042826552,
+    "ci_low": 0.7198261694820179,
+    "ci_high": 0.7754251404515626,
+    "note": ""
+   },
+   {
+    "axis": "held judgment",
+    "specification": "best case (held pairs counted as no gap)",
+    "role": "sensitivity",
+    "k": 446,
+    "n": 934,
+    "estimate": 0.47751605995717344,
+    "ci_low": 0.44559347413566014,
+    "ci_high": 0.5095777526275204,
+    "note": ""
+   },
+   {
+    "axis": "interval",
+    "specification": "Jeffreys binomial",
+    "role": "main",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.61861715746252,
+    "ci_high": 0.6899076352964757,
+    "note": ""
+   },
+   {
+    "axis": "interval",
+    "specification": "owner cluster bootstrap",
+    "role": "sensitivity",
+    "k": 446,
+    "n": 681,
+    "estimate": 0.6549192364170338,
+    "ci_low": 0.6185567010309279,
+    "ci_high": 0.6916299559471366,
+    "note": "2000 resamples over 672 owners"
+   }
+  ],
+  "core_gap": [
+   {
+    "axis": "duplicate handling",
+    "specification": "one pair per content group",
+    "role": "main",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.4822827900623104,
+    "ci_high": 0.5571966809272115,
+    "note": ""
+   },
+   {
+    "axis": "duplicate handling",
+    "specification": "all copies (group-size weighted)",
+    "role": "sensitivity",
+    "k": null,
+    "n": 684,
+    "estimate": 0.5219298245614035,
+    "ci_low": 0.4824561403508772,
+    "ci_high": 0.5594713656387665,
+    "note": "interval bootstrapped over the 681 content groups, not the 684 copies"
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "repository pair",
+    "role": "main",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.4822827900623104,
+    "ci_high": 0.5571966809272115,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "one pair per owner",
+    "role": "sensitivity",
+    "k": 348,
+    "n": 672,
+    "estimate": 0.5178571428571429,
+    "ci_low": 0.48006878712936885,
+    "ci_high": 0.5554920464711701,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "organisation-owned only",
+    "role": "sensitivity",
+    "k": 78,
+    "n": 150,
+    "estimate": 0.52,
+    "ci_low": 0.4403065626639514,
+    "ci_high": 0.5989298832618511,
+    "note": ""
+   },
+   {
+    "axis": "unit of analysis",
+    "specification": "user-owned only",
+    "role": "sensitivity",
+    "k": 276,
+    "n": 531,
+    "estimate": 0.519774011299435,
+    "ci_low": 0.4772687955491508,
+    "ci_high": 0.5620643187393007,
+    "note": ""
+   },
+   {
+    "axis": "slot space",
+    "specification": "closed 18 slots",
+    "role": "main",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.4822827900623104,
+    "ci_high": 0.5571966809272115,
+    "note": ""
+   },
+   {
+    "axis": "slot space",
+    "specification": "core 3 only (install/build/test)",
+    "role": "sensitivity",
+    "k": 354,
+    "n": 617,
+    "estimate": 0.5737439222042139,
+    "ci_low": 0.5344532593029001,
+    "ci_high": 0.6123445432844944,
+    "note": ""
+   },
+   {
+    "axis": "slot space",
+    "specification": "COMMAND 7 only (= excluding VERSION and NUMERIC)",
+    "role": "sensitivity",
+    "k": 354,
+    "n": 658,
+    "estimate": 0.5379939209726444,
+    "ci_low": 0.4998037169779509,
+    "ci_high": 0.575850701915251,
+    "note": ""
+   },
+   {
+    "axis": "held judgment",
+    "specification": "pairs answering no closed slot excluded",
+    "role": "main",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.4822827900623104,
+    "ci_high": 0.5571966809272115,
+    "note": ""
+   },
+   {
+    "axis": "held judgment",
+    "specification": "worst case (held pairs counted as gaps)",
+    "role": "sensitivity",
+    "k": 607,
+    "n": 934,
+    "estimate": 0.6498929336188437,
+    "ci_low": 0.6188755848409069,
+    "ci_high": 0.6799829214811614,
+    "note": ""
+   },
+   {
+    "axis": "held judgment",
+    "specification": "best case (held pairs counted as no gap)",
+    "role": "sensitivity",
+    "k": 354,
+    "n": 934,
+    "estimate": 0.37901498929336186,
+    "ci_low": 0.3483150645765134,
+    "ci_high": 0.41046343226349236,
+    "note": ""
+   },
+   {
+    "axis": "interval",
+    "specification": "Jeffreys binomial",
+    "role": "main",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.4822827900623104,
+    "ci_high": 0.5571966809272115,
+    "note": ""
+   },
+   {
+    "axis": "interval",
+    "specification": "owner cluster bootstrap",
+    "role": "sensitivity",
+    "k": 354,
+    "n": 681,
+    "estimate": 0.5198237885462555,
+    "ci_low": 0.48099415204678364,
+    "ci_high": 0.5583090379008746,
+    "note": "2000 resamples over 672 owners"
+   }
+  ],
+  "contradiction": [
+   {
+    "axis": "command identity",
+    "specification": "full command line",
+    "role": "sensitivity",
+    "k": 73,
+    "n": 681,
+    "estimate": 0.10719530102790015,
+    "ci_low": 0.08563072111242935,
+    "ci_high": 0.13208939122968255,
+    "note": ""
+   },
+   {
+    "axis": "command identity",
+    "specification": "tool identity",
+    "role": "main",
+    "k": 38,
+    "n": 681,
+    "estimate": 0.055800293685756244,
+    "ci_low": 0.04041133435316579,
+    "ci_high": 0.07495218944818316,
+    "note": ""
+   },
+   {
+    "axis": "command identity",
+    "specification": "tool identity, package managers folded",
+    "role": "sensitivity",
+    "k": 35,
+    "n": 681,
+    "estimate": 0.0513950073421439,
+    "ci_low": 0.03667557269359139,
+    "ci_high": 0.06991429696119397,
+    "note": ""
+   }
+  ],
+  "gt_conflict": [
+   {
+    "axis": "ground-truth priority",
+    "specification": "priority rule (CI > lockfile > make > py)",
+    "role": "main",
+    "k": 74,
+    "n": 681,
+    "estimate": 0.10866372980910426,
+    "ci_low": 0.08695430973098538,
+    "ci_high": 0.1336902418168521,
+    "note": ""
+   },
+   {
+    "axis": "ground-truth priority",
+    "specification": "CI evidence only",
+    "role": "sensitivity",
+    "k": 70,
+    "n": 681,
+    "estimate": 0.1027900146842878,
+    "ci_low": 0.08166818947820205,
+    "ci_high": 0.12727859895219676,
+    "note": ""
+   },
+   {
+    "axis": "ground-truth priority",
+    "specification": "lockfile only",
+    "role": "sensitivity",
+    "k": 32,
+    "n": 681,
+    "estimate": 0.04698972099853157,
+    "ci_low": 0.03297316328359568,
+    "ci_high": 0.06484296876077876,
+    "note": ""
+   },
+   {
+    "axis": "ground-truth priority",
+    "specification": "two evidence families must agree",
+    "role": "sensitivity",
+    "k": 58,
+    "n": 681,
+    "estimate": 0.08516886930983847,
+    "ci_low": 0.0659552411300347,
+    "ci_high": 0.10789813120674475,
+    "note": ""
+   }
+  ],
+  "adjusted": [
+   {
+    "axis": "length measure",
+    "specification": "non-empty lines",
+    "role": "main",
+    "k": null,
+    "n": 681,
+    "estimate": 0.4859326691825374,
+    "ci_low": 0.4520897889150973,
+    "ci_high": 0.519905040206947,
+    "note": "one-sidedness at the mean covariate vector"
+   },
+   {
+    "axis": "length measure",
+    "specification": "whitespace tokens",
+    "role": "sensitivity",
+    "k": null,
+    "n": 681,
+    "estimate": 0.4841540921327205,
+    "ci_low": 0.4502678979042698,
+    "ci_high": 0.5181866255356485,
+    "note": "one-sidedness at the mean covariate vector"
+   },
+   {
+    "axis": "length measure",
+    "specification": "characters",
+    "role": "sensitivity",
+    "k": null,
+    "n": 681,
+    "estimate": 0.48468901672665776,
+    "ci_low": 0.4507913014469518,
+    "ci_high": 0.518728197338946,
+    "note": "one-sidedness at the mean covariate vector"
+   },
+   {
+    "axis": "length measure",
+    "specification": "markdown sections",
+    "role": "sensitivity",
+    "k": null,
+    "n": 681,
+    "estimate": 0.48919295069028,
+    "ci_low": 0.4552437214719917,
+    "ci_high": 0.523242165420676,
+    "note": "one-sidedness at the mean covariate vector"
+   }
+  ]
+ },
+ "spread": {
+  "one_sided": {
+   "main": 0.6549192364170338,
+   "spec_low": 0.5737439222042139,
+   "spec_high": 0.6564327485380117,
+   "n_specifications": 11,
+   "bound_low": 0.47751605995717344,
+   "bound_high": 0.7483940042826552
+  },
+  "core_gap": {
+   "main": 0.5198237885462555,
+   "spec_low": 0.5178571428571429,
+   "spec_high": 0.5737439222042139,
+   "n_specifications": 11,
+   "bound_low": 0.37901498929336186,
+   "bound_high": 0.6498929336188437
+  },
+  "contradiction": {
+   "main": 0.055800293685756244,
+   "spec_low": 0.0513950073421439,
+   "spec_high": 0.10719530102790015,
+   "n_specifications": 3,
+   "bound_low": null,
+   "bound_high": null
+  },
+  "gt_conflict": {
+   "main": 0.10866372980910426,
+   "spec_low": 0.04698972099853157,
+   "spec_high": 0.10866372980910426,
+   "n_specifications": 4,
+   "bound_low": null,
+   "bound_high": null
+  }
+ }
+}

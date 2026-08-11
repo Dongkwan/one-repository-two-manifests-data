@@ -1,0 +1,99 @@
+{
+ "built_at": "2026-08-11T11:36:33.312152+00:00",
+ "input": "manifests.jsonl",
+ "prior_study_file": "D:\\dongkwan\\papers\\ist\\paper\\experiment\\results\\oss_large.json",
+ "prior_study_repos": 704,
+ "exclusions": [
+  {
+   "step": "fetched with >=2 manifests",
+   "remaining": 6008,
+   "removed": 0
+  },
+  {
+   "step": "prior-study repositories",
+   "remaining": 6008,
+   "removed": 0
+  },
+  {
+   "step": "forks",
+   "remaining": 4705,
+   "removed": 1303
+  },
+  {
+   "step": "template repositories",
+   "remaining": 4664,
+   "removed": 41
+  },
+  {
+   "step": "mirrors",
+   "remaining": 4664,
+   "removed": 0
+  },
+  {
+   "step": "archived repositories",
+   "remaining": 4658,
+   "removed": 6
+  },
+  {
+   "step": "missing AGENTS.md or CLAUDE.md",
+   "remaining": 4658,
+   "removed": 0
+  },
+  {
+   "step": "educational or list repositories",
+   "remaining": 4624,
+   "removed": 34
+  },
+  {
+   "step": "generated manifests",
+   "remaining": 4557,
+   "removed": 67
+  },
+  {
+   "step": "duplicate content (43 groups)",
+   "remaining": 2909,
+   "removed": 1648
+  },
+  {
+   "step": "not an independent pair",
+   "remaining": 934,
+   "removed": 1975
+  }
+ ],
+ "screening_rules": {
+  "educational_regex": "\\b(tutorials?|courses?|bootcamps?|curriculum|syllabus|lessons?|exercises?|homework|assignments?|workshops?|katas?|cheat-?sheets?|leetcode|interview[-_ ]?(questions|prep|preparation)|learn(ing)?[-_ ](to[-_ ])?(code|python|rust|go|java\\w*)|awesome-[a-z0-9-]+|(30|100)[-_ ]days[-_ ]of|from[-_ ]?scratch)\\b",
+  "educational_matched_on": "nameWithOwner + description",
+  "generated_regex": "(auto-?generated|generated (automatically|by|with) |do not edit (this file|manually|by hand)|<!--\\s*generated|@generated)",
+  "generated_matched_on": "first 15 lines of either manifest",
+  "removed_listed_in": "screened_out.jsonl"
+ },
+ "coordination_strategy_per_repository": {
+  "import": 2304,
+  "symlink": 537,
+  "pair": 940,
+  "identical": 155,
+  "thin": 251,
+  "pointer": 370
+ },
+ "coordination_strategy_per_distinct_pair": {
+  "import": 790,
+  "symlink": 480,
+  "pair": 934,
+  "identical": 100,
+  "thin": 248,
+  "pointer": 357
+ },
+ "coordination_strategy_note": "RQ1 is a prevalence question and is reported per repository, before the content dedup; the deduped column answers a question about distinct documents and is what RQ2/RQ3 are measured on",
+ "split": {
+  "rule": "sha1('split:'+owner) %% 100 < 30 -> dev",
+  "dev": 282,
+  "holdout": 652
+ },
+ "pairs": 934,
+ "owners": 919,
+ "precision_target": {
+  "goal": "95% CI half-width <= 0.03 for a proportion",
+  "n_required_srs_worst_case": 1068,
+  "note": "worst case p=0.5, simple random sample; recompute under the realised clustering by owner before claiming it"
+ }
+}

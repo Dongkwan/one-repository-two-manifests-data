@@ -1,0 +1,175 @@
+{
+ "seed": 20260811,
+ "drawn": 400,
+ "usable": 400,
+ "failed": 0,
+ "history_depth": 100,
+ "complete_histories": 393,
+ "co_introduced": {
+  "k": 113,
+  "n": 393,
+  "rate": 0.2875318066157761,
+  "ci": [
+   0.24446273147085323,
+   0.3337172232389969
+  ],
+  "first": {
+   "CLAUDE.md": 196,
+   "AGENTS.md": 84
+  }
+ },
+ "intro_gap_median_days": 26,
+ "co_edit_rate_median": 0.15384615384615385,
+ "never_co_edited": {
+  "k": 108,
+  "n": 400,
+  "rate": 0.27,
+  "ci": [
+   0.22826243699138202,
+   0.3150521828113408
+  ]
+ },
+ "edit_gap_buckets": {
+  "same day": 141,
+  "1-7 days": 79,
+  "8-30 days": 92,
+  "31-180 days": 86,
+  "more than 180 days": 2
+ },
+ "edit_gap_median_days": 4,
+ "gap_over_180d": {
+  "k": 2,
+  "n": 400,
+  "rate": 0.005,
+  "ci": [
+   0.0010404263077493773,
+   0.015942375984221276
+  ]
+ },
+ "by_edit_gap": {
+  "same day": {
+   "n": 94,
+   "one_sided": 51,
+   "one_sided_rate": 0.5425531914893617,
+   "one_sided_ci": [
+    0.4418300535799089,
+    0.6407004680724324
+   ],
+   "core_gap": 39,
+   "core_gap_rate": 0.4148936170212766,
+   "median_asymmetry": 0.2
+  },
+  "1-7 days": {
+   "n": 63,
+   "one_sided": 49,
+   "one_sided_rate": 0.7777777777777778,
+   "one_sided_ci": [
+    0.6641655343858168,
+    0.8665443432682309
+   ],
+   "core_gap": 40,
+   "core_gap_rate": 0.6349206349206349,
+   "median_asymmetry": 0.8333333333333334
+  },
+  "8-30 days": {
+   "n": 70,
+   "one_sided": 47,
+   "one_sided_rate": 0.6714285714285714,
+   "one_sided_ci": [
+    0.5562100889014994,
+    0.7727983945934491
+   ],
+   "core_gap": 36,
+   "core_gap_rate": 0.5142857142857142,
+   "median_asymmetry": 0.4
+  },
+  "31-180 days": {
+   "n": 68,
+   "one_sided": 50,
+   "one_sided_rate": 0.7352941176470589,
+   "one_sided_ci": [
+    0.6222157057409703,
+    0.8288270729034888
+   ],
+   "core_gap": 40,
+   "core_gap_rate": 0.5882352941176471,
+   "median_asymmetry": 0.6666666666666666
+  },
+  "more than 180 days": {
+   "n": 2,
+   "one_sided": 1,
+   "one_sided_rate": 0.5,
+   "one_sided_ci": [
+    0.06083027592009738,
+    0.9391697240799026
+   ],
+   "core_gap": 0,
+   "core_gap_rate": 0.0,
+   "median_asymmetry": 0.2
+  }
+ },
+ "co_edited_contrast": {
+  "co_edited": {
+   "n": 90,
+   "one_sided_rate": 0.5555555555555556,
+   "ci": [
+    0.4524945644600715,
+    0.6551068640740918
+   ],
+   "core_gap_rate": 0.4222222222222222,
+   "median_asymmetry": 0.25
+  },
+  "other": {
+   "n": 207,
+   "one_sided_rate": 0.714975845410628,
+   "ci": [
+    0.650811612714643,
+    0.7731763607461929
+   ],
+   "core_gap_rate": 0.5652173913043478,
+   "median_asymmetry": 0.6
+  },
+  "by_slot_count": {
+   "1-2": {
+    "co_edited": {
+     "n": 35,
+     "one_sided": 18,
+     "rate": 0.5142857142857142
+    },
+    "other": {
+     "n": 78,
+     "one_sided": 58,
+     "rate": 0.7435897435897436
+    }
+   },
+   "3-4": {
+    "co_edited": {
+     "n": 25,
+     "one_sided": 11,
+     "rate": 0.44
+    },
+    "other": {
+     "n": 87,
+     "one_sided": 53,
+     "rate": 0.6091954022988506
+    }
+   },
+   "5-99": {
+    "co_edited": {
+     "n": 30,
+     "one_sided": 21,
+     "rate": 0.7
+    },
+    "other": {
+     "n": 42,
+     "one_sided": 37,
+     "rate": 0.8809523809523809
+    }
+   }
+  },
+  "median_n_union": {
+   "co_edited": 3,
+   "other": 3
+  }
+ }
+}

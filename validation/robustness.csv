@@ -1,0 +1,40 @@
+outcome,axis,specification,role,k,n,estimate,ci_low,ci_high,note
+one_sided,duplicate handling,one pair per content group,main,446,681,0.6549192364170338,0.61861715746252,0.6899076352964757,
+one_sided,duplicate handling,all copies (group-size weighted),sensitivity,,684,0.6564327485380117,0.6211453744493393,0.6930983847283406,"interval bootstrapped over the 681 content groups, not the 684 copies"
+one_sided,unit of analysis,repository pair,main,446,681,0.6549192364170338,0.61861715746252,0.6899076352964757,
+one_sided,unit of analysis,one pair per owner,sensitivity,440,672,0.6547619047619048,0.6182107688681127,0.6899831613310358,
+one_sided,unit of analysis,organisation-owned only,sensitivity,98,150,0.6533333333333333,0.5748226349360885,0.7259908678287008,
+one_sided,unit of analysis,user-owned only,sensitivity,348,531,0.655367231638418,0.6141872998223177,0.694858661192221,
+one_sided,slot space,closed 18 slots,main,446,681,0.6549192364170338,0.61861715746252,0.6899076352964757,n changes with the space: a pair answering nothing inside it is not analysable there
+one_sided,slot space,core 3 only (install/build/test),sensitivity,354,617,0.5737439222042139,0.5344532593029001,0.6123445432844944,n changes with the space: a pair answering nothing inside it is not analysable there
+one_sided,slot space,COMMAND 7 only (= excluding VERSION and NUMERIC),sensitivity,421,658,0.6398176291793313,0.6025888387987908,0.6758194504650563,n changes with the space: a pair answering nothing inside it is not analysable there
+one_sided,held judgment,pairs answering no closed slot excluded,main,446,681,0.6549192364170338,0.61861715746252,0.6899076352964757,
+one_sided,held judgment,worst case (held pairs counted as gaps),sensitivity,699,934,0.7483940042826552,0.7198261694820179,0.7754251404515626,
+one_sided,held judgment,best case (held pairs counted as no gap),sensitivity,446,934,0.47751605995717344,0.44559347413566014,0.5095777526275204,
+one_sided,interval,Jeffreys binomial,main,446,681,0.6549192364170338,0.61861715746252,0.6899076352964757,
+one_sided,interval,owner cluster bootstrap,sensitivity,446,681,0.6549192364170338,0.6185567010309279,0.6916299559471366,2000 resamples over 672 owners
+core_gap,duplicate handling,one pair per content group,main,354,681,0.5198237885462555,0.4822827900623104,0.5571966809272115,
+core_gap,duplicate handling,all copies (group-size weighted),sensitivity,,684,0.5219298245614035,0.4824561403508772,0.5594713656387665,"interval bootstrapped over the 681 content groups, not the 684 copies"
+core_gap,unit of analysis,repository pair,main,354,681,0.5198237885462555,0.4822827900623104,0.5571966809272115,
+core_gap,unit of analysis,one pair per owner,sensitivity,348,672,0.5178571428571429,0.48006878712936885,0.5554920464711701,
+core_gap,unit of analysis,organisation-owned only,sensitivity,78,150,0.52,0.4403065626639514,0.5989298832618511,
+core_gap,unit of analysis,user-owned only,sensitivity,276,531,0.519774011299435,0.4772687955491508,0.5620643187393007,
+core_gap,slot space,closed 18 slots,main,354,681,0.5198237885462555,0.4822827900623104,0.5571966809272115,
+core_gap,slot space,core 3 only (install/build/test),sensitivity,354,617,0.5737439222042139,0.5344532593029001,0.6123445432844944,
+core_gap,slot space,COMMAND 7 only (= excluding VERSION and NUMERIC),sensitivity,354,658,0.5379939209726444,0.4998037169779509,0.575850701915251,
+core_gap,held judgment,pairs answering no closed slot excluded,main,354,681,0.5198237885462555,0.4822827900623104,0.5571966809272115,
+core_gap,held judgment,worst case (held pairs counted as gaps),sensitivity,607,934,0.6498929336188437,0.6188755848409069,0.6799829214811614,
+core_gap,held judgment,best case (held pairs counted as no gap),sensitivity,354,934,0.37901498929336186,0.3483150645765134,0.41046343226349236,
+core_gap,interval,Jeffreys binomial,main,354,681,0.5198237885462555,0.4822827900623104,0.5571966809272115,
+core_gap,interval,owner cluster bootstrap,sensitivity,354,681,0.5198237885462555,0.48099415204678364,0.5583090379008746,2000 resamples over 672 owners
+contradiction,command identity,full command line,sensitivity,73,681,0.10719530102790015,0.08563072111242935,0.13208939122968255,
+contradiction,command identity,tool identity,main,38,681,0.055800293685756244,0.04041133435316579,0.07495218944818316,
+contradiction,command identity,"tool identity, package managers folded",sensitivity,35,681,0.0513950073421439,0.03667557269359139,0.06991429696119397,
+gt_conflict,ground-truth priority,priority rule (CI > lockfile > make > py),main,74,681,0.10866372980910426,0.08695430973098538,0.1336902418168521,
+gt_conflict,ground-truth priority,CI evidence only,sensitivity,70,681,0.1027900146842878,0.08166818947820205,0.12727859895219676,
+gt_conflict,ground-truth priority,lockfile only,sensitivity,32,681,0.04698972099853157,0.03297316328359568,0.06484296876077876,
+gt_conflict,ground-truth priority,two evidence families must agree,sensitivity,58,681,0.08516886930983847,0.0659552411300347,0.10789813120674475,
+adjusted,length measure,non-empty lines,main,,681,0.4859326691825374,0.4520897889150973,0.519905040206947,one-sidedness at the mean covariate vector
+adjusted,length measure,whitespace tokens,sensitivity,,681,0.4841540921327205,0.4502678979042698,0.5181866255356485,one-sidedness at the mean covariate vector
+adjusted,length measure,characters,sensitivity,,681,0.48468901672665776,0.4507913014469518,0.518728197338946,one-sidedness at the mean covariate vector
+adjusted,length measure,markdown sections,sensitivity,,681,0.48919295069028,0.4552437214719917,0.523242165420676,one-sidedness at the mean covariate vector

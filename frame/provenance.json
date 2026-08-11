@@ -1,0 +1,45 @@
+{
+ "assembled_at": "2026-08-11T11:22:26.471177+00:00",
+ "frame": {
+  "definition": "public repositories with a PushEvent, PullRequestEvent, CreateEvent or ReleaseEvent recorded in GH Archive during the window below",
+  "source": "https://data.gharchive.org",
+  "event_types": [
+   "CreateEvent",
+   "PullRequestEvent",
+   "PushEvent",
+   "ReleaseEvent"
+  ],
+  "window_days": [
+   "2026-08-03",
+   "2026-08-09"
+  ],
+  "hours_fetched": 168,
+  "hours_expected": 168,
+  "distinct_repositories": 2064666
+ },
+ "scan": {
+  "order": "frame permuted once before scanning",
+  "shuffle_seed": 20260811,
+  "probed_paths": {
+   "AGENTS.md": "AGENTS.md",
+   "CLAUDE.md": "CLAUDE.md"
+  },
+  "stopping_rule": "stop when the target number of repositories carrying both manifests is reached; because the frame is permuted, an early stop is a random sample of it rather than a prefix",
+  "repositories_scanned": 142560,
+  "coverage_of_frame": 0.069047,
+  "carrying_at_least_one": 16718,
+  "carrying_both": 6009,
+  "rate_at_least_one": 0.11727,
+  "rate_both": 0.042151,
+  "unresolvable": 0,
+  "unresolvable_note": "repositories the API never returned -- deleted, renamed or made private between the archive window and the scan"
+ },
+ "known_gaps": [
+  "missingness is reported as a single not_extractable count rather than separated into not_applicable, not_found, not_extractable and ambiguous"
+ ],
+ "closed_gaps": [
+  "commit totals and the language breakdown are back-filled in stage 3 for every repository in the study sample",
+  "generated manifests and course/tutorial repositories are screened in stage 4; the removed rows and the matching rules are in screened_out.jsonl and sample_provenance.json",
+  "manifest git modes are read from the root tree in stage 3, so a symlinked manifest is identified by its mode rather than inferred from how short its body is"
+ ]
+}

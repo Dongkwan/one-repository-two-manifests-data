@@ -1,0 +1,216 @@
+{
+ "n_pairs": 681,
+ "n_owners": 672,
+ "one_sided_model": {
+  "params": {
+   "const": 0.9974188171752514,
+   "log_total_lines": -0.19928570527586065,
+   "log_length_ratio": 0.09155339783144273
+  },
+  "ci_low": {
+   "const": -0.026779390897406552,
+   "log_total_lines": -0.38888624113144876,
+   "log_length_ratio": -0.03708524873244509
+  },
+  "ci_high": {
+   "const": 2.0216170252479095,
+   "log_total_lines": -0.009685169420272532,
+   "log_length_ratio": 0.22019204439533055
+  },
+  "pvalues": {
+   "const": 0.05629855498824167,
+   "log_total_lines": 0.03939062478143486,
+   "log_length_ratio": 0.1630382267636813
+  },
+  "adjusted_at_mean": {
+   "estimate": 0.4859326691825374,
+   "ci_low": 0.4520897889150973,
+   "ci_high": 0.519905040206947,
+   "note": "predicted one-sidedness at the mean covariate vector, interval by the delta method at that same point"
+  }
+ },
+ "slot_family": [
+  {
+   "kind": "COMMAND",
+   "slot": "install",
+   "tier": "core",
+   "both": 119,
+   "only_a": 70,
+   "only_b": 79,
+   "neither": 413,
+   "stated": 268,
+   "one_sided_rate": 0.5559701492537313,
+   "p": 0.512356476909519,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "build",
+   "tier": "core",
+   "both": 212,
+   "only_a": 74,
+   "only_b": 117,
+   "neither": 278,
+   "stated": 403,
+   "one_sided_rate": 0.4739454094292804,
+   "p": 0.0022874614851792372,
+   "p_holm": 0.03202446079250932
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "test",
+   "tier": "core",
+   "both": 256,
+   "only_a": 82,
+   "only_b": 109,
+   "neither": 234,
+   "stated": 447,
+   "one_sided_rate": 0.4272930648769575,
+   "p": 0.059647821148888454,
+   "p_holm": 0.5964782114888846
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "lint",
+   "tier": "quality",
+   "both": 185,
+   "only_a": 55,
+   "only_b": 86,
+   "neither": 355,
+   "stated": 326,
+   "one_sided_rate": 0.4325153374233129,
+   "p": 0.011256941042959082,
+   "p_holm": 0.14634023355846806
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "format",
+   "tier": "quality",
+   "both": 77,
+   "only_a": 31,
+   "only_b": 37,
+   "neither": 536,
+   "stated": 145,
+   "one_sided_rate": 0.4689655172413793,
+   "p": 0.5446122234192592,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "typecheck",
+   "tier": "quality",
+   "both": 51,
+   "only_a": 27,
+   "only_b": 46,
+   "neither": 557,
+   "stated": 124,
+   "one_sided_rate": 0.5887096774193549,
+   "p": 0.034415913668175036,
+   "p_holm": 0.3785750503499254
+  },
+  {
+   "kind": "COMMAND",
+   "slot": "run",
+   "tier": "convenience",
+   "both": 170,
+   "only_a": 53,
+   "only_b": 79,
+   "neither": 379,
+   "stated": 302,
+   "one_sided_rate": 0.4370860927152318,
+   "p": 0.029171626999401647,
+   "p_holm": 0.35005952399281975
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "line_length",
+   "tier": "config",
+   "both": 7,
+   "only_a": 14,
+   "only_b": 7,
+   "neither": 653,
+   "stated": 28,
+   "one_sided_rate": 0.75,
+   "p": 0.18924713134765625,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "max_file_lines",
+   "tier": "config",
+   "both": 1,
+   "only_a": 3,
+   "only_b": 10,
+   "neither": 667,
+   "stated": 14,
+   "one_sided_rate": 0.9285714285714286,
+   "p": 0.09228515625,
+   "p_holm": 0.83056640625
+  },
+  {
+   "kind": "NUMERIC",
+   "slot": "coverage",
+   "tier": "config",
+   "both": 12,
+   "only_a": 5,
+   "only_b": 11,
+   "neither": 653,
+   "stated": 28,
+   "one_sided_rate": 0.5714285714285714,
+   "p": 0.210113525390625,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "VERSION",
+   "slot": "python",
+   "tier": "config",
+   "both": 37,
+   "only_a": 22,
+   "only_b": 22,
+   "neither": 600,
+   "stated": 81,
+   "one_sided_rate": 0.5432098765432098,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "VERSION",
+   "slot": "go",
+   "tier": "config",
+   "both": 8,
+   "only_a": 6,
+   "only_b": 11,
+   "neither": 656,
+   "stated": 25,
+   "one_sided_rate": 0.68,
+   "p": 0.332305908203125,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "VERSION",
+   "slot": "rust",
+   "tier": "config",
+   "both": 4,
+   "only_a": 1,
+   "only_b": 4,
+   "neither": 672,
+   "stated": 9,
+   "one_sided_rate": 0.5555555555555556,
+   "p": 0.375,
+   "p_holm": 1.0
+  },
+  {
+   "kind": "VERSION",
+   "slot": "typescript",
+   "tier": "config",
+   "both": 8,
+   "only_a": 3,
+   "only_b": 6,
+   "neither": 664,
+   "stated": 17,
+   "one_sided_rate": 0.5294117647058824,
+   "p": 0.5078125,
+   "p_holm": 1.0
+  }
+ ]
+}

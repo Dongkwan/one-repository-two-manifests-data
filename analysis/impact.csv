@@ -1,0 +1,19 @@
+kind,slot,tier,one_sided_pairs,prevalence,risk,assessed,detectability,unrecoverable_pairs,mean_recovery_cost,composite,consequence
+COMMAND,build,core,191,0.28046989720998533,3,191,0.7801047120418848,42,1.4899328859060403,0.2756704017975934,"the task cannot complete: wrong installer, wrong build, wrong test runner"
+COMMAND,test,core,191,0.28046989720998533,3,191,0.7225130890052356,53,1.673913043478261,0.3908255123539553,"the task cannot complete: wrong installer, wrong build, wrong test runner"
+COMMAND,install,core,149,0.21879588839941264,3,149,0.8523489932885906,22,1.4488188976377954,0.14041416629088765,"the task cannot complete: wrong installer, wrong build, wrong test runner"
+COMMAND,lint,quality,141,0.20704845814977973,2,141,0.8156028368794326,26,1.5391304347826087,0.11752537828002302,the work completes but fails review or CI style gates
+COMMAND,run,convenience,132,0.19383259911894274,1,132,0.696969696969697,40,1.065217391304348,0.06256783502521866,the agent takes a slower route to the same place
+COMMAND,typecheck,quality,73,0.10719530102790015,2,73,0.5753424657534247,31,1.5714285714285714,0.14306691839731484,the work completes but fails review or CI style gates
+COMMAND,format,quality,68,0.09985315712187959,2,68,0.7205882352941176,19,1.6734693877551021,0.0933800833108574,the work completes but fails review or CI style gates
+VERSION,python,config,44,0.06461086637298091,1,0,,,,,output differs from the project's conventions
+NUMERIC,line_length,config,21,0.030837004405286344,1,0,,,,,output differs from the project's conventions
+VERSION,go,config,17,0.024963289280469897,1,0,,,,,output differs from the project's conventions
+NUMERIC,coverage,config,16,0.023494860499265784,1,0,,,,,output differs from the project's conventions
+NUMERIC,max_file_lines,config,13,0.01908957415565345,1,0,,,,,output differs from the project's conventions
+VERSION,typescript,config,9,0.013215859030837005,1,0,,,,,output differs from the project's conventions
+VERSION,rust,config,5,0.007342143906020558,1,0,,,,,output differs from the project's conventions
+VERSION,node,config,4,0.005873715124816446,1,0,,,,,output differs from the project's conventions
+NUMERIC,max_function_lines,config,3,0.004405286343612335,1,0,,,,,output differs from the project's conventions
+VERSION,ruby,config,3,0.004405286343612335,1,0,,,,,output differs from the project's conventions
+VERSION,java,config,1,0.0014684287812041115,1,0,,,,,output differs from the project's conventions

@@ -1,0 +1,34 @@
+kind,slot,rule,pattern
+COMMAND,format,COMMAND/purpose:format,^(black|isort|ruff format|prettier|gofmt|rustfmt|cargo fmt|make fmt|make format|\w+ format)\b
+COMMAND,typecheck,COMMAND/purpose:typecheck,^(mypy|pyright|tsc|make typecheck|make types)\b
+COMMAND,lint,COMMAND/purpose:lint,^(ruff check|ruff|flake8|pylint|eslint|golangci-lint|cargo clippy|make lint|\w+ lint)\b
+COMMAND,test,COMMAND/purpose:test,^(pytest|unittest|tox|nox|jest|vitest|mocha|go test|cargo test|make test|\w+ test)\b
+COMMAND,install,COMMAND/purpose:install,^(pip install|pip3 install|uv sync|uv pip install|poetry install|(npm|pnpm|yarn|bun) (install|ci|add)|cargo fetch|go mod download|make install|make setup)\b
+COMMAND,build,COMMAND/purpose:build,^(make build|cargo build|go build|docker build|tsc -b|\w+ build)\b
+COMMAND,run,COMMAND/purpose:run,^(uvicorn|gunicorn|flask run|fastapi dev|\w+ start|\w+ dev|make run|make serve)\b
+NUMERIC,line_length,NUMERIC/line_length:(?:max(?:imum)?\s+)?line[\s-]*(?:length|,"(?:max(?:imum)?\s+)?line[\s-]*(?:length|limit|width)[^\d\n]{0,24}(\d{2,3})"
+NUMERIC,line_length,"NUMERIC/line_length:(\d{2,3})\s*(?:characters?|chars?|column","(\d{2,3})\s*(?:characters?|chars?|columns?)\b[^\n]{0,24}line"
+NUMERIC,max_function_lines,"NUMERIC/max_function_lines:(?:functions?|methods?)[^\n]{0,40}?(?:un","(?:functions?|methods?)[^\n]{0,40}?(?:under|below|max(?:imum)?|no more than|fewer than|<=?)[^\d\n]{0,10}(\d{1,3})\s*lines"
+NUMERIC,max_file_lines,"NUMERIC/max_file_lines:files?[^\n]{0,40}?(?:under|max(?:imum)?|","files?[^\n]{0,40}?(?:under|max(?:imum)?|no more than|<=?)[^\d\n]{0,10}(\d{2,4})\s*lines"
+NUMERIC,coverage,"NUMERIC/coverage:(?:coverage|covered)[^\n]{0,30}?(\d{2,3}","(?:coverage|covered)[^\n]{0,30}?(\d{2,3})\s*%"
+NUMERIC,coverage,"NUMERIC/coverage:(\d{2,3})\s*%[^\n]{0,20}coverage","(\d{2,3})\s*%[^\n]{0,20}coverage"
+VERSION,go,VERSION/go,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,java,VERSION/java,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,node,VERSION/node,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,node.js,VERSION/node.js,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,python,VERSION/python,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,ruby,VERSION/ruby,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,rust,VERSION/rust,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+VERSION,typescript,VERSION/typescript,"\b(python|node(?:\.js)?|go|rust|java|typescript|ruby)\b[\s:]*(?:version[\s:]*)?[>=^~\s]*(\d+(?:\.\d+){0,2})\b"
+PATH,(any path),PATH/must,\b(always|must|should|ensure|make sure|be sure to|required to|you have to)\b
+POLICY,(object phrase),POLICY/must,\b(always|must|should|ensure|make sure|be sure to|required to|you have to)\b
+PATH,(any path),PATH/must_not,\b(never|do not|don't|must not|must never|should not|shouldn't|avoid|refrain from|no longer)\b
+POLICY,(object phrase),POLICY/must_not,\b(never|do not|don't|must not|must never|should not|shouldn't|avoid|refrain from|no longer)\b
+NORMALIZE,command rewrite,REWRITE,^python3?\s+-m\s+pytest\b -> pytest
+NORMALIZE,command rewrite,REWRITE,^python3?\s+-m\s+unittest\b -> unittest
+NORMALIZE,command rewrite,REWRITE,^python3?\s+-m\s+mypy\b -> mypy
+NORMALIZE,command rewrite,REWRITE,^(npm|yarn|pnpm|bun)\s+run\s+ -> \1 
+NORMALIZE,command rewrite,REWRITE,^go\s+test\b.* -> go test
+NORMALIZE,runner prefix,RUNNER_PREFIX,^(uv run|poetry run|pipenv run|pdm run|rye run|hatch run|nix develop -c|npx|pnpm dlx|bunx)\s+
+NORMALIZE,noise flags,NOISE_FLAG,"\s+-(?:q|v{1,3}|s)\b|\s+-n\s+\S+|\s+--(?:quiet|verbose|no-header|color=\w+|tb=\w+|maxfail=\d+|timeout=\d+|show-error-codes|pretty|no-cov)\b"
+NORMALIZE,multiplexers,MULTIPLEXER,bun cargo docker dotnet git go gradle make mvn npm pip pip3 pnpm poetry ruff uv yarn

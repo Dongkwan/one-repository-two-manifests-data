@@ -1,0 +1,109 @@
+{
+ "n_scanned": 142560,
+ "n_indexed": 16718,
+ "n_both": 6009,
+ "n_sample": 934,
+ "n_analysable": 681,
+ "logs": {
+  "scan.log": {
+   "backoffs": 9
+  },
+  "scan2.log": {
+   "backoffs": 3
+  },
+  "scan3.log": {
+   "backoffs": 19
+  }
+ },
+ "transport": {
+  "codes": {
+   "502": 30,
+   "504": 1
+  },
+  "n_clean_windows": 222,
+  "n_windows_after_failure": 22,
+  "mean_yield_clean": 12.028693693693688,
+  "mean_yield_after_failure": 12.010454545454547,
+  "smd": 0.03809901410390411
+ },
+ "balance_within_frame": [
+  {
+   "covariate": "stars",
+   "smd": -0.018920288353592152
+  },
+  {
+   "covariate": "forks",
+   "smd": -0.032845336794132374
+  },
+  {
+   "covariate": "disk_kb",
+   "smd": 0.00442299453560124
+  },
+  {
+   "covariate": "age_days",
+   "smd": -0.07170737726036454
+  },
+  {
+   "covariate": "days_since_push",
+   "smd": -0.2025167340323766
+  },
+  {
+   "covariate": "organisation-owned",
+   "smd": 0.10047065165003771
+  }
+ ],
+ "response_model": {
+  "covariates": [
+   "log_stars",
+   "log_forks",
+   "log_disk",
+   "age_days",
+   "days_since_push",
+   "is_org"
+  ],
+  "beta": {
+   "log_stars": 0.35052630198901175,
+   "log_forks": -0.35410385444908515,
+   "log_disk": 0.04891106882498336,
+   "age_days": -0.12304223985749187,
+   "days_since_push": -40.68043420823412,
+   "is_org": 0.1543106626148342
+  },
+  "pvalues": {
+   "log_stars": 4.940284508551139e-10,
+   "log_forks": 1.1483440434124359e-05,
+   "log_disk": 0.0012929068188928267,
+   "age_days": 1.2101730868060142e-05,
+   "days_since_push": 3.2881584912760577e-09,
+   "is_org": 0.12328639155238467
+  },
+  "weight_min": 2.3289591378918155,
+  "weight_max": 23.639192130114015,
+  "note": "attrition within the frame, not the frame's own boundary"
+ },
+ "tipping_point": [
+  {
+   "statistic": "pairs with >=1 one-sided slot",
+   "observed": 0.6549192364170338,
+   "k": 446,
+   "n": 681,
+   "missing_pairs": 362,
+   "floor": 0.5,
+   "required_rate_in_missing": 0.2085635359116022,
+   "verdict": "reachable"
+  },
+  {
+   "statistic": "pairs with a core gap",
+   "observed": 0.5198237885462555,
+   "k": 354,
+   "n": 681,
+   "missing_pairs": 362,
+   "floor": 0.4,
+   "required_rate_in_missing": 0.17458563535911614,
+   "verdict": "reachable"
+  }
+ ],
+ "conversion_rate": 0.11333000499251124,
+ "shortfall_both": 3191,
+ "shortfall_pairs_est": 362
+}

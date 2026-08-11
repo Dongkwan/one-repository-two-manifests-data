@@ -1,0 +1,12 @@
+step,remaining,removed
+fetched with >=2 manifests,6008,0
+prior-study repositories,6008,0
+forks,4705,1303
+template repositories,4664,41
+mirrors,4664,0
+archived repositories,4658,6
+missing AGENTS.md or CLAUDE.md,4658,0
+educational or list repositories,4624,34
+generated manifests,4557,67
+duplicate content (43 groups),2909,1648
+not an independent pair,934,1975

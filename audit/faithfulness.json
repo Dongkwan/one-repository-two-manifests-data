@@ -1,0 +1,21 @@
+{
+ "all": {
+  "n": 29476,
+  "with_span": 29476,
+  "traceable": 27096,
+  "span_rate": 1.0,
+  "traceable_rate": 0.9192563441443886
+ },
+ "closed_slot_space": {
+  "n": 6972,
+  "with_span": 6972,
+  "traceable": 6889,
+  "span_rate": 1.0,
+  "traceable_rate": 0.9880952380952381
+ },
+ "closed_untraceable_by_kind": {
+  "COMMAND": 75,
+  "VERSION": 3,
+  "NUMERIC": 5
+ }
+}
